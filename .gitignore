@@ -12,3 +12,4 @@ server/node_modules/
 server/.env
 npm-debug.log*
 generated-data/
+.firebase/

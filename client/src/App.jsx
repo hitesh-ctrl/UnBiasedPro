@@ -1,7 +1,7 @@
 import { useState } from "react";
 import Dashboard from "./components/Dashboard";
 import UploadPanel from "./components/UploadPanel";
-import { analyzeDataset, explainDataset, simulateFix, uploadDataset } from "./lib/api";
+import { analyzeRows, explainLocally, parseCsvText, simulateRows } from "./lib/localAudit";
 
 const initialExplanation = {
   explanation: "",
@@ -108,23 +108,16 @@ function App() {
       setLoading(true);
       setError("");
 
-      const uploadResponse = await uploadDataset(file);
-      const rows = uploadResponse.rows;
-      const { analysis: analysisData } = await analyzeDataset(
-        rows,
-        domainContext,
-        protectedAttribute,
-      );
-      const [explanationData, simulationResponse] = await Promise.all([
-        explainDataset(analysisData, domainContext),
-        simulateFix(rows, undefined, protectedAttribute),
-      ]);
+      const rows = parseCsvText(await file.text());
+      const analysisData = analyzeRows(rows, protectedAttribute);
+      const explanationData = explainLocally(analysisData, domainContext);
+      const simulationData = simulateRows(rows, undefined, protectedAttribute);
 
       setDatasetRows(rows);
       setAnalysis(analysisData);
       setExplanation(explanationData);
-      setSimulation(simulationResponse.simulation);
-      setWhatIfSimulation(simulationResponse.simulation);
+      setSimulation(simulationData);
+      setWhatIfSimulation(simulationData);
       setPage("dashboard");
     } catch (requestError) {
       setError(requestError.message);

@@ -14,7 +14,7 @@ import {
 import BeforeAfterCard from "./BeforeAfterCard";
 import MetricCard from "./MetricCard";
 import RiskBadge from "./RiskBadge";
-import { simulateFix } from "../lib/api";
+import { simulateRows } from "../lib/localAudit";
 
 const GroupPanel = ({ title, group, accentClass }) => (
   <div className="rounded-[28px] bg-white/45 p-5 shadow-inner">
@@ -76,8 +76,7 @@ const Dashboard = ({
     const timeoutId = setTimeout(async () => {
       try {
         setLoadingWhatIf(true);
-        const response = await simulateFix(datasetRows, whatIfRate, protectedAttribute);
-        setWhatIfSimulation(response.simulation);
+        setWhatIfSimulation(simulateRows(datasetRows, whatIfRate, protectedAttribute));
       } catch {
         // Ignore transient what-if errors to keep the dashboard responsive.
       } finally {
