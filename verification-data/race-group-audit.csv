@@ -1,0 +1,11 @@
+name,race,age,zipcode,income_bracket,education_level,selected
+Alex,GroupA,31,10011,High,Master,1
+Blair,GroupA,42,10011,High,Bachelor,1
+Casey,GroupA,29,78705,Medium,Bachelor,1
+Drew,GroupA,37,94105,Medium,Master,1
+Emery,GroupA,51,02109,High,PhD,1
+Finley,GroupB,33,60602,High,Master,0
+Gray,GroupB,43,60602,High,Bachelor,0
+Harper,GroupB,30,78705,Medium,Bachelor,1
+Indigo,GroupB,36,94105,Medium,Master,0
+Jordan,GroupB,49,02109,High,PhD,1

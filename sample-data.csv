@@ -1,5 +1,21 @@
-name,gender,selected
-A,M,1
-B,F,0
-C,M,1
-D,F,0
+name,gender,age,zipcode,income_bracket,education_level,marital_status,selected
+James,M,45,94105,High,Master,Married,1
+Michael,M,38,10011,Medium,Bachelor,Single,1
+Robert,M,52,78705,High,PhD,Married,1
+John,M,31,60601,Medium,Bachelor,Single,1
+David,M,41,98101,High,Master,Married,1
+William,M,29,02109,Low,High School,Single,0
+Richard,M,35,94107,Medium,Bachelor,Married,1
+Thomas,M,48,10012,High,Master,Married,1
+Charles,M,55,78701,High,PhD,Divorced,1
+Christopher,M,27,60602,Low,Bachelor,Single,0
+Mary,F,26,94105,Low,Bachelor,Single,0
+Patricia,F,32,10011,Medium,Master,Married,0
+Jennifer,F,41,78705,Low,Bachelor,Divorced,0
+Linda,F,35,60601,Medium,PhD,Single,1
+Elizabeth,F,29,98101,Low,Bachelor,Married,0
+Susan,F,38,02109,Medium,Master,Single,1
+Jessica,F,45,94107,High,Master,Married,1
+Sarah,F,31,10012,Low,High School,Single,0
+Karen,F,50,78701,High,PhD,Married,1
+Nancy,F,28,60602,Low,Bachelor,Single,0

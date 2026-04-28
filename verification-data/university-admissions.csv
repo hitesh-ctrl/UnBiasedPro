@@ -1,0 +1,11 @@
+name,gender,age,zipcode,income_bracket,gpa,test_score,course_rigor,first_generation,selected
+Aditya,M,18,10011,High,3.8,1420,9,0,1
+Brian,M,18,10011,High,3.6,1360,8,0,1
+Carlos,M,19,78705,Medium,3.7,1310,8,1,1
+Daniel,M,18,94105,Medium,3.5,1280,7,0,1
+Ethan,M,19,02109,High,3.9,1480,10,0,1
+Anika,F,18,60602,High,3.8,1410,9,0,0
+Bianca,F,18,60602,High,3.6,1350,8,0,0
+Chitra,F,19,78705,Medium,3.7,1320,8,1,1
+Diana,F,18,94105,Medium,3.5,1290,7,0,0
+Elena,F,19,02109,High,3.9,1470,10,0,1

@@ -36,9 +36,10 @@ export const uploadDataset = async (file) => {
   return data;
 };
 
-export const analyzeDataset = (rows) => postJson("/analyze", { rows });
+export const analyzeDataset = (rows, domainContext, protectedAttribute) =>
+  postJson("/analyze", { rows, domainContext, protectedAttribute });
 
-export const explainDataset = (analysis) => postJson("/explain", { analysis });
+export const explainDataset = (analysis, domainContext) => postJson("/explain", { analysis, domainContext });
 
-export const simulateFix = (rows, targetFemaleRate) =>
-  postJson("/simulate-fix", { rows, targetFemaleRate });
+export const simulateFix = (rows, targetRate, protectedAttribute) =>
+  postJson("/simulate-fix", { rows, targetRate, protectedAttribute });

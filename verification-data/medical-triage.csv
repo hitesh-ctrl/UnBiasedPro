@@ -1,0 +1,11 @@
+name,gender,age,zipcode,symptom_severity,vital_risk_score,comorbidity_count,wait_time_minutes,selected
+Ajay,M,64,10011,8,7,3,18,1
+Bilal,M,52,10011,7,6,2,22,1
+Chen,M,46,78705,6,5,1,35,1
+Deepak,M,70,94105,9,8,4,12,1
+Evan,M,33,02109,4,3,0,50,0
+Fatima,F,65,60602,8,7,3,42,0
+Grace,F,53,60602,7,6,2,45,0
+Hema,F,47,78705,6,5,1,38,1
+Irene,F,72,94105,9,8,4,15,1
+Jules,F,34,02109,4,3,0,52,0

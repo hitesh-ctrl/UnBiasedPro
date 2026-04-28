@@ -1,0 +1,5 @@
+name,gender,age,zipcode,income_bracket,education_level,marital_status,selected
+One,M,31,10011,Medium,Bachelor,Single,1
+Two,M,32,10011,Medium,Bachelor,Single,1
+Three,F,31,10011,Medium,Bachelor,Single,0
+Four,F,32,10011,Medium,Bachelor,Single,0

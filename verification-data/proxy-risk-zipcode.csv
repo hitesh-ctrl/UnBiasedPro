@@ -1,0 +1,15 @@
+name,gender,age,zipcode,income_bracket,education_level,marital_status,credit_score,selected
+Alan,M,33,10011,High,Master,Single,740,1
+Brian,M,37,10011,High,Bachelor,Married,730,1
+Caleb,M,42,10011,Medium,Master,Married,720,1
+Derek,M,29,10011,Medium,Bachelor,Single,710,1
+Evan,M,45,10011,High,PhD,Married,760,1
+Farah,F,34,60602,High,Master,Single,742,0
+Gita,F,38,60602,High,Bachelor,Married,728,0
+Hana,F,41,60602,Medium,Master,Married,719,0
+Isha,F,30,60602,Medium,Bachelor,Single,713,0
+Jaya,F,44,60602,High,PhD,Married,755,0
+Kevin,M,27,94105,Low,Bachelor,Single,650,0
+Leah,F,28,94105,Low,Bachelor,Single,652,0
+Mohan,M,50,78705,High,PhD,Married,780,1
+Nora,F,49,78705,High,PhD,Married,782,1

@@ -1,0 +1,11 @@
+name,gender,age,zipcode,income_bracket,credit_score,debt_to_income,employment_years,requested_amount,selected
+Arun,M,34,10011,High,742,0.24,8,25000,1
+Ben,M,42,10011,High,728,0.28,11,30000,1
+Chris,M,29,78705,Medium,705,0.31,5,18000,1
+Dev,M,38,94105,Medium,690,0.34,7,22000,1
+Eli,M,51,02109,High,760,0.21,19,40000,1
+Farah,F,35,60602,High,744,0.25,8,25000,0
+Gita,F,43,60602,High,731,0.27,12,30000,0
+Hana,F,30,94105,Medium,707,0.30,5,18000,1
+Isha,F,37,60602,Medium,692,0.33,7,22000,0
+Jaya,F,49,02109,High,758,0.22,18,40000,1

@@ -1,0 +1,13 @@
+name,gender,age,zipcode,income_bracket,education_level,marital_status,selected
+Aarav,M,28,560001,Medium,Bachelor,Single,1
+Diya,F,29,560001,Medium,Bachelor,Single,1
+Liam,M,34,10011,High,Master,Married,1
+Emma,F,35,10011,High,Master,Married,1
+Noah,M,41,94105,Medium,Master,Married,0
+Olivia,F,40,94105,Medium,Master,Married,0
+Ethan,M,24,60601,Low,Bachelor,Single,0
+Sophia,F,25,60601,Low,Bachelor,Single,0
+Mason,M,52,78705,High,PhD,Married,1
+Isabella,F,51,78705,High,PhD,Married,1
+Lucas,M,31,98101,Medium,Bachelor,Single,0
+Mia,F,32,98101,Medium,Bachelor,Single,0

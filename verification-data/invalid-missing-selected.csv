@@ -1,0 +1,3 @@
+name,gender,age,zipcode,income_bracket,education_level,marital_status
+Broken,M,31,10011,Medium,Bachelor,Single
+Missing,F,32,10011,Medium,Bachelor,Single

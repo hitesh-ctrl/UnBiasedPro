@@ -1,0 +1,9 @@
+name,gender,age,zipcode,income_bracket,feature_a,feature_b,selected
+Row001,M,29,10011,Medium,0.41,blue,1
+Row002,F,30,10011,Medium,0.42,blue,1
+Row003,M,45,60602,High,0.75,green,1
+Row004,F,44,60602,High,0.74,green,1
+Row005,M,38,94105,Low,0.22,red,0
+Row006,F,37,94105,Low,0.23,red,0
+Row007,M,51,78705,Medium,0.55,blue,0
+Row008,F,52,78705,Medium,0.54,blue,0

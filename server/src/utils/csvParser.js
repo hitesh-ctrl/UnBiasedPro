@@ -10,8 +10,7 @@ export const parseCsvBuffer = (buffer) => {
   });
 
   return records.map((record) => ({
-    name: record.name,
-    gender: record.gender,
+    ...record,
     selected: normalizeSelected(record.selected),
   }));
 };
